@@ -3,7 +3,7 @@
 ## 1. System Flow & Architecture
 The following diagram illustrates the detailed interaction flow between the User, the Orchestrator, and the specialized AI agents (Categorizer, Storyteller, and Judge).
 
-![System Structure Diagram](Stucture-Diagram.drawio.jpg)
+![System Structure Diagram](Stucture-Diagram.drawio.png)
 
 ## 2. System Explanation
 This project utilizes a multi-agent workflow to generate high-quality, safe, and age-appropriate bedtime stories for children aged 5-10.
